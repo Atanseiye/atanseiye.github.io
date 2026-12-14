@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" fill="none"><defs>
+<linearGradient id="bg" x1=".15" x2=".85" y1="0" y2="1"><stop stop-color="#b9f2de"/><stop offset=".62" stop-color="#65d0ba"/><stop offset="1" stop-color="#31aa92"/></linearGradient>
+<linearGradient id="bezel" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#384a4b"/><stop offset=".36" stop-color="#0a1216"/><stop offset=".53" stop-color="#93b5b1"/><stop offset=".9" stop-color="#172c2b"/></linearGradient>
+<linearGradient id="card" x2="1" y2=".57"><stop stop-color="#002723"/><stop offset="1" stop-color="#00685e"/></linearGradient>
+<filter id="s" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="25"/></filter>
+</defs>
+<rect width="680" height="410" fill="url(#bg)"/>
+<g fill="#e4fff6" opacity=".33"><path d="M-100 480 240-40h76L-24 480zM-6 510 334-10h27L21 510zM519 470 859-50h-85L434 470z"/></g>
+<g transform="translate(132 37) rotate(-11 200 300)">
+ <rect x="-12" y="30" width="403" height="700" rx="73" fill="#004d47" fill-opacity=".58" filter="url(#s)"/>
+ <rect x="0" y="0" width="403" height="700" rx="66" fill="url(#bezel)" stroke="#385553" stroke-width="3"/>
+ <rect x="5" y="5" width="393" height="690" rx="63" fill="#080f11"/><rect x="14" y="14" width="375" height="680" rx="54" fill="#f8fcfb"/>
+ <rect x="146" y="25" width="110" height="30" rx="15" fill="#080f11"/>
+ <circle cx="240" cy="40" r="6" fill="#161e28"/><circle cx="241" cy="39" r="3" fill="#283952"/>
+ <g fill="#1f3130"><rect x="310" y="39" width="4" height="6" rx="1"/><rect x="316" y="35" width="4" height="10" rx="1"/><rect x="322" y="31" width="4" height="14" rx="1"/><rect x="333" y="33" width="20" height="11" rx="3"/></g>
+ <path d="M68 66 38 96h19l-4 21 29-32H64z" fill="#00ad87"/>
+ <g font-family="Arial, sans-serif" font-weight="bold" letter-spacing="-1.1">
+ <text x="85" y="102" fill="#073734" font-size="33">EDN<tspan fill="#009b7c">Light</tspan></text>
+ <circle cx="337" cy="90" r="21" fill="#e1f5ef"/><path d="M326 86h21m-21 8h21" stroke="#075143" stroke-width="3" stroke-linecap="round"/>
+ <rect x="38" y="138" width="327" height="175" rx="22" fill="url(#card)"/>
+ <g stroke="#53dfbe" opacity=".28"><circle cx="302" cy="221" r="59"/><circle cx="302" cy="221" r="48"/><circle cx="302" cy="221" r="37"/></g><path d="M307 183 276 226h21l-5 32 35-46h-24z" fill="#b0ffda"/>
+ <text x="60" y="201" font-size="29" fill="#fff">Buy electricity</text>
+ <rect x="60" y="235" width="126" height="43" rx="21.5" fill="#c2ffdf"/><text x="82" y="263" letter-spacing="-.2" fill="#063932" font-size="18">Buy now</text>
+ <text x="41" y="363" font-size="24" fill="#102f2a">My meters</text>
+ <rect x="40" y="388" width="322" height="82" rx="13" fill="#fff" stroke="#cee3de"/>
+ <circle cx="83" cy="428" r="24" fill="#d4f8ee"/><path d="M70 427l13-12 13 12v14H70z" stroke="#087867" stroke-width="2.2"/>
+ <text x="126" y="435" fill="#153a36" font-size="19">Home</text></g>
+</g></svg>
